@@ -46,13 +46,10 @@ _Weeks 9 - 12:_ Create a functional code that will add special functionalities t
 _Weeks 13 - 14: _Generate advanced unit-, integration and application tests to detect all possible system anomalies and make sure that the whole project does not contain any bugs. Also write a well-documented wiki with relevant information for the users and for other developers. If applicable, create and update application descriptions for the public.
 
 #### Works Cited
-
-[1] https://github.com/MicBrain
-[2] http://research.microsoft.com/pubs/72896/fast07-final.pdf
-
-[3] http://curl.haxx.se/docs/manpage.html
-
-[4] http://curl.haxx.se/dev/readme-http2.html
+1. https://github.com/MicBrain
+2. http://research.microsoft.com/pubs/72896/fast07-final.pdf
+3. http://curl.haxx.se/docs/manpage.html
+4. http://curl.haxx.se/dev/readme-http2.html
 
 [5] https://ecsft.cern.ch/dist/cvmfs/doc/html/df/da1/structdownload_1_1_job_info.html
 
