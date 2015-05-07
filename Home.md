@@ -4,7 +4,7 @@
 * [Personal Information](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#personal-information)
 * [Background](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#background)
 * [Proposal](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#proposal)
-* [Proposal Detailed Description/Timeline](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#]roposal_detailed_description/Timeline)
+* [Proposal Detailed Description/Timeline](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#proposal_detailed_description/Timeline)
 * Works Cited
 
 #### Abstract
