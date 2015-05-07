@@ -5,7 +5,7 @@
 * [Background](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#background)
 * [Proposal](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#proposal)
 * [Timeline](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#timeline)
-* Works Cited
+* [Works Cited](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#works_cited)
 
 #### Abstract
    CernVM-FS software system possesses a rich array of functionalities, but still needs some compilation of software tools that will make this technology more advanced and provide better performance. The purpose of this proposal is to suggest an implementation of new ideas and manipulation of some portions of previously written code. The methodology followed is to propose new techniques that will be useful for making CernVM-FS a better, stronger and faster product.
@@ -43,3 +43,18 @@ _Weeks 7 - 8:_ Develop download manager’s replication module to use the vector
 _Weeks 9 - 12:_ Create a functional code that will add special functionalities to CernVM-FS file system such as the ability to prefetch provided list of data chunks in the background and also to extend system’s meta-data by a storages that saves prefetched data. Planning to do very extensive thinking, because these functionalities involve conceptual tricks challenges.
 
 _Weeks 13 - 14: _Generate advanced unit-, integration and application tests to detect all possible system anomalies and make sure that the whole project does not contain any bugs. Also write a well-documented wiki with relevant information for the users and for other developers. If applicable, create and update application descriptions for the public.
+
+#### Works Cited
+[1] https://github.com/MicBrain
+
+[2] research.microsoft.com/pubs/72896/fast07-final.pdf
+
+[3] http://curl.haxx.se/docs/manpage.html
+
+[4] http://curl.haxx.se/dev/readme-http2.html
+
+[5] https://ecsft.cern.ch/dist/cvmfs/doc/html/df/da1/structdownload_1_1_job_info.html
+
+[6] https://github.com/cvmfs/cvmfs/tree/devel/cvmfs
+
+[7] http://daniel.haxx.se/blog/2015/02/10/http2-is-at-5/
