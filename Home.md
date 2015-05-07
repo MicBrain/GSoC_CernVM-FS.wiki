@@ -1,11 +1,12 @@
 ## Welcome to the GSoC CernVM-FS Wiki!
 
+#### Index
 * [Abstract](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#abstract)
 * [Personal Information](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#personal-information)
 * [Background](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#background)
 * [Proposal](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#proposal)
 * [Timeline](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#timeline)
-* [Works Cited](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#works_cited)
+* [Works Cited](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#works-cited)
 
 #### Abstract
    CernVM-FS software system possesses a rich array of functionalities, but still needs some compilation of software tools that will make this technology more advanced and provide better performance. The purpose of this proposal is to suggest an implementation of new ideas and manipulation of some portions of previously written code. The methodology followed is to propose new techniques that will be useful for making CernVM-FS a better, stronger and faster product.
@@ -45,6 +46,7 @@ _Weeks 9 - 12:_ Create a functional code that will add special functionalities t
 _Weeks 13 - 14: _Generate advanced unit-, integration and application tests to detect all possible system anomalies and make sure that the whole project does not contain any bugs. Also write a well-documented wiki with relevant information for the users and for other developers. If applicable, create and update application descriptions for the public.
 
 #### Works Cited
+
 [1] https://github.com/MicBrain
 
 [2] research.microsoft.com/pubs/72896/fast07-final.pdf
