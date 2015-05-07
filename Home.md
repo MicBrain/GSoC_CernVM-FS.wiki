@@ -1,1 +1,1 @@
-# Welcome to the GSoC CernVM-FS Wiki!
+## Welcome to the GSoC CernVM-FS Wiki!
