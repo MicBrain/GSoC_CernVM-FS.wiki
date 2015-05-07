@@ -4,7 +4,7 @@
 * [Personal Information](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#personal-information)
 * [Background](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#background)
 * [Proposal](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#proposal)
-* [Proposal Detailed Description/Timeline](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#proposal_detailed_description/timeline)
+* [Proposal Time-line](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#proposal_time-line)
 * Works Cited
 
 #### Abstract
@@ -30,7 +30,7 @@ I suppose that CernVM-FS’s download manager would be more comfortable for the 
 
 It is also very essential to understand the methodology of development of CernVM-FS file system code by a prefetch thread. After getting familiarized with the techniques and implementation details used in cvmfs/cvmfs/ [6], I realized that this could be a good starting point. Here we can generate the logic for prefetching a given list of data chunks. My strategy here is to prefetch the data as accurately as possible and early enough so we can reduce/eliminate the latency. Understanding where to store the prefetched data is an important question too. I believe that a convenient solution would be storing prefetched data in in a “prefetch buffer”, which would be part of the file system’s metadata. Even though this technique requires a little bit more sophisticated memory system design, it will separate non-prefetched data from the prefetched one causing no cache pollution.
 
-#### Proposal Detailed Description/Timeline:
+#### Proposal Time-line
 
 _Prework Period:_ Even though HTTP/2 has a lot of advantages such as the utilization of fewer TCP connections, it is still in a developmental stage and considered to be a work in progress. Therefore, we should be very careful with HTTP/2, because it might still contain some flaws. That is the reason why I am planning to spend my pre-work period in order to understand how to use the whole power of this technology. Additionally, researching libcurl will be another primary goal during that period of time, because HTTP/2 support in libcurl is not secure enough. One example is when the developer tries to use  https:// or http:// schemes, and libcurl stops supporting HTTP/2 and goes back to HTTP/1.1.
 
