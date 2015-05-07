@@ -1,8 +1,8 @@
 ## Welcome to the GSoC CernVM-FS Wiki!
 
-* [Abstract](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#Abstract)
-* [Personal Information](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#Personal-Information)
-* [Background](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#Background)
+* [Abstract](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#abstract)
+* [Personal Information](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#personal-information)
+* [Background](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#background)
 * Proposal
 * Works Cited
 
