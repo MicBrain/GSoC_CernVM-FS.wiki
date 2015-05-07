@@ -3,7 +3,8 @@
 * [Abstract](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#abstract)
 * [Personal Information](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#personal-information)
 * [Background](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#background)
-* [Proposal Description](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#proposal-description)
+* [Proposal](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#proposal)
+* [Proposal Detailed Description/Timeline](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#]roposal_detailed_description/Timeline)
 * Works Cited
 
 #### Abstract
@@ -15,4 +16,7 @@
 #### Background
    Learning and practice have always been two important factors of my life, so much so that I take them for granted, and never thought of following a different path. As a young software engineer, mathematician and designer, who systematically expands his knowledge in technical sciences, I bring my fundamental theoretical knowledge in technical sciences matched with hands-on studies in various areas including Computer Science, Mathematics and Physics. I have been involved in the field of Computer Science for three years and throughout that time I have become proficient in C++, C, Python and Java languages. I am very passionate in utilizing my knowledge of algorithms in the field of scientific research. I’m a huge fan of open source development and very active in GitHub [1]. I gained most of my programming experience from open source development: whilst developing side-projects and contributing on other projects. I am comfortable in working with software and hardware design patterns, UNIX, git, OOP and various text editors. Right now in my computer I have two operating systems: a Linux distribution, Ubuntu, and Windows 8.
 
-#### Proposal Description
+#### Proposal
+
+
+#### Proposal Detailed Description/Timeline:
