@@ -1,6 +1,6 @@
 ## Welcome to the GSoC CernVM-FS Wiki!
 
-1. Abstract
+1. [Abstract](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#what-it-does)
 2. Personal Information
 3. Background
 4. Proposal
