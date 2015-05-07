@@ -1,6 +1,7 @@
 ## Welcome to the GSoC CernVM-FS Wiki!
 
 #### Index
+<img src="https://cloud.githubusercontent.com/assets/5885065/7526927/532bb11a-f4cb-11e4-8ed4-2d9162a8ec36.png" alt="algo Logo" title="algo" align="right" />
 * [Abstract](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#abstract)
 * [Personal Information](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#personal-information)
 * [Background](https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Home#background)
