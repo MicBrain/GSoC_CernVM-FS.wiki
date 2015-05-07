@@ -48,8 +48,7 @@ _Weeks 13 - 14: _Generate advanced unit-, integration and application tests to d
 #### Works Cited
 
 [1] https://github.com/MicBrain
-
-[2] research.microsoft.com/pubs/72896/fast07-final.pdf
+[2] http://research.microsoft.com/pubs/72896/fast07-final.pdf
 
 [3] http://curl.haxx.se/docs/manpage.html
 
