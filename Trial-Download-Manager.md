@@ -15,7 +15,7 @@
    Here you can find some results that can help us to compare the speeds of downloading files using Regular, Pipelined and Multiplexed Requests.
 
 | Number of Files  | Regular Request (avg. time) | Pipelined Request (avg. time) | Multiplexed Request (avg. time) |
-| ---------------- | --------------- | ----------------- | ------------------- |
+| :--------------: | --------------- | ----------------- | ------------------- |
 |       5          | Content Cell    | Content Cell      | Content Cell        |
 |      10          | Content Cell    | Content Cell      | Content Cell        |
 |      25          | Content Cell    | Content Cell      | Content Cell        |
