@@ -16,7 +16,7 @@
 
 | Number of Files  | Regular Request (avg. time) | Pipelined Request (avg. time) | Multiplexed Request (avg. time) |
 | ---------------- | --------------- | ----------------- | ------------------- |
-| Content Cell     | Content Cell    | Content Cell      | Content Cell        |
+| 5                | Content Cell    | Content Cell      | Content Cell        |
 | Content Cell     | Content Cell    | Content Cell      | Content Cell        |
 | Content Cell     | Content Cell    | Content Cell      | Content Cell        |
 | Content Cell     | Content Cell    | Content Cell      | Content Cell        |
