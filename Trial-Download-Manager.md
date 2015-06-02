@@ -12,7 +12,7 @@
 
 ### Some results after the experiments
 
-   Here you can find some results that can help us to compare the speeds of downloading files using Regular, Pipelined and Multiplexed Requests.
+   Here you can find some results that can help us to compare the speeds of downloading files using Regular, Pipelined and Multiplexed Requests. For this specific experiment I created a public server that includes 2.000.000 files each containing 4Kb of memory.
 
 | Number of Files  | Regular Request (avg. time) | Pipelined Request (avg. time) | Multiplexed Request (avg. time) |
 | :--------------: | :-------------: | :---------------: | :-----------------: |
