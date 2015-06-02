@@ -11,3 +11,5 @@
    * Akamai Edge Servers support
 
 ### Some results after the experiments
+
+   Here you can find some results that can help us to compare the speeds of downloading files using Regular, Pipelined and Multiplexed Requests.
