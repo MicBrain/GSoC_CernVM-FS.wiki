@@ -21,3 +21,5 @@
 |      25          | Content Cell    | Content Cell      | Content Cell        |
 |      50          | Content Cell    | Content Cell      | Content Cell        |
 |     100          | Content Cell    | Content Cell      | Content Cell        |
+|     250          | Content Cell    | Content Cell      | Content Cell        |
+|     500          | Content Cell    | Content Cell      | Content Cell        |
