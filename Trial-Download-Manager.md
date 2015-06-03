@@ -17,7 +17,7 @@
 | Number of Files  | Regular Request (avg. time) | Pipelined Request (avg. time) | Multiplexed Request (avg. time) |
 | :--------------: | :-------------: | :---------------: | :-----------------: |
 |       5          | 1.1869 seconds  | 0.6267 seconds    | Content Cell        |
-|      10          | Content Cell    | Content Cell      | Content Cell        |
+|      10          | 2.4187 seconds  | 1.1357 seconds    | Content Cell        |
 |      25          | Content Cell    | Content Cell      | Content Cell        |
 |      50          | Content Cell    | Content Cell      | Content Cell        |
 |     100          | Content Cell    | Content Cell      | Content Cell        |
