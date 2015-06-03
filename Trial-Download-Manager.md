@@ -17,7 +17,7 @@
 | Number of Files  | Regular Request (avg. time) | Pipelined Request (avg. time) | Multiplexed Request (avg. time) |
 | :--------------: | :-------------: | :---------------: | :-----------------: |
 |       5          | 1.1869 seconds  | 0.6267 seconds    | 0.0328 seconds       |
-|      10          | 2.4187 seconds  | 1.1357 seconds    | 0.76 seconds        |
+|      10          | 2.4187 seconds  | 1.1357 seconds    | 0.0619 seconds        |
 |      25          | 5.7115 seconds  | 3.3981 seconds    | 1.889 seconds       |
 |      50          | 10.7404 seconds | 6.5168  seconds   | 3.907 seconds       |
 |     100          | 19.9996 seconds | 12.1113 seconds   | 7.976 seconds       |
