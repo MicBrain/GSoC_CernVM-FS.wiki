@@ -1,6 +1,6 @@
 ### What is Download Manager?
 
-   "Download Manager" is a functional software application that allows users to play with three various choices for requesting files from the server. Those choices are <Regular Request> without any fancy attributes, <Pipelined Request> using HTTP/1.1 technology and <Multiplexed Request> using HTTP/2 technology. This package is an experimental collection of C++ and C programs that helps us to test the speed of downloading various files using HTTP connection.
+   "Download Manager" is a functional software application that allows users to play with three various choices for requesting files from the server. Those choices are <Regular Request> without any fancy attributes, <Pipelined Request> using HTTP/1.1 technology and <Multiplexed Request> using HTTP/2 technology. This package is an experimental collection of C++ and C programs that helps us to test the speed of downloading various files using HTTP connection. You can find the source code of the program in this [link][web1].
 
 ### Software Requirements
 
@@ -30,3 +30,5 @@
 
 
 ![alt tag](https://cloud.githubusercontent.com/assets/5885065/7952929/14d63b54-0972-11e5-8e35-f37d72b6be46.png)
+
+[web1]: https://github.com/MicBrain/Trial-Download-Manager
