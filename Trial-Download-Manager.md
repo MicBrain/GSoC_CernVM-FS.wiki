@@ -26,7 +26,7 @@
 |     500          | 99.6116 seconds | 53.8454 seconds   | 37.946 seconds      |
 |    1000          | 198.677 seconds | 103.712 seconds   | 79.347 seconds      |
 
-
+   And here is the graphical representation of the results:
 
 
 ![alt tag](https://cloud.githubusercontent.com/assets/5885065/7952929/14d63b54-0972-11e5-8e35-f37d72b6be46.png)
