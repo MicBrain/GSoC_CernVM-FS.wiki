@@ -20,7 +20,7 @@
 |      10          | 2.4187 seconds  | 1.1357 seconds    | Content Cell        |
 |      25          | 5.7115 seconds  | 3.3981 seconds    | Content Cell        |
 |      50          | 10.7404 seconds | 6.5168  seconds   | Content Cell        |
-|     100          | Content Cell    | Content Cell      | Content Cell        |
+|     100          | 19.9996 seconds   | Content Cell      | Content Cell        |
 |     200          | Content Cell    | Content Cell      | Content Cell        |
 |     250          | Content Cell    | Content Cell      | Content Cell        |
 |     500          | Content Cell    | Content Cell      | Content Cell        |
