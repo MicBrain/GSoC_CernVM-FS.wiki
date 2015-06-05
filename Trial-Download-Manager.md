@@ -21,7 +21,7 @@
 |      25          | 5.7115 seconds  | 3.3981 seconds    | 0.1996 seconds      |
 |      50          | 10.7404 seconds | 6.5168  seconds   | 0.4134 seconds      |
 |     100          | 19.9996 seconds | 12.1113 seconds   | 0.8303 seconds      |
-|     200          | 42.6127 seconds | 22.9481 seconds   | 1.511 seconds       |
+|     200          | 42.6127 seconds | 22.9481 seconds   | 1.5117 seconds      |
 |     250          | 50.8068 seconds | 27.8424 seconds   | 3.4013 seconds      |
 |     500          | 99.6116 seconds | 53.8454 seconds   | 6.0645 seconds      |
 |    1000          | 198.677 seconds | 103.712 seconds   | 12.089  seconds     |
