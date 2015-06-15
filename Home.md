@@ -44,7 +44,7 @@ _Weeks 7 - 8:_ Develop download manager’s replication module to use the vector
 
 _Weeks 9 - 12:_ Create a functional code that will add special functionalities to CernVM-FS file system such as the ability to prefetch provided list of data chunks in the background and also to extend system’s meta-data by a storages that saves prefetched data. Planning to do very extensive thinking, because these functionalities involve conceptual tricks challenges.
 
-_Weeks 13 - 14: _Generate advanced unit-, integration and application tests to detect all possible system anomalies and make sure that the whole project does not contain any bugs. Also write a well-documented wiki with relevant information for the users and for other developers. If applicable, create and update application descriptions for the public.
+_Weeks 13 - 14:_ Generate advanced unit-, integration and application tests to detect all possible system anomalies and make sure that the whole project does not contain any bugs. Also write a well-documented wiki with relevant information for the users and for other developers. If applicable, create and update application descriptions for the public.
 
 #### Works Cited
 1. https://github.com/MicBrain
