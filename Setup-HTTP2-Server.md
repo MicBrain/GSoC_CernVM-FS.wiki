@@ -8,7 +8,7 @@
 * [Known implementations of HTTP/2][web1] 
 * [Servers that support HTTP/2][web2]
 
-   Please not that HTTP/2 is becoming more and more popular every day and this list might not be a complete reference of all available implementation. Don't hesitate to contact me if you know any other(new) implementations of HTTP/2 or servers that support HTTP/2 by default.
+Please not that HTTP/2 is becoming more and more popular every day and this list might not be a complete reference of all available implementation. Don't hesitate to contact me if you know any other(new) implementations of HTTP/2 or servers that support HTTP/2 by default.
 
 [web1]: https://github.com/http2/http2-spec/wiki/Implementations
 [web2]: https://en.wikipedia.org/wiki/HTTP/2#HTTP.2FHTTPS_servers
