@@ -16,15 +16,15 @@
 
 | Number of Files  | Regular Request (avg. time) | Pipelined Request (avg. time) | Multiplexed Request (avg. time) |
 | :--------------: | :-------------: | :---------------: | :-----------------: |
-|       5          | 1.1869 seconds  | 0.6267 seconds    | 0.0389 seconds      |
-|      10          | 2.4187 seconds  | 1.1357 seconds    | 0.0792 seconds      |
-|      25          | 5.7115 seconds  | 3.3981 seconds    | 0.1996 seconds      |
-|      50          | 10.7404 seconds | 6.5168  seconds   | 0.4134 seconds      |
-|     100          | 19.9996 seconds | 12.1113 seconds   | 0.8303 seconds      |
-|     200          | 42.6127 seconds | 22.9481 seconds   | 1.5117 seconds      |
-|     250          | 50.8068 seconds | 27.8424 seconds   | 3.4013 seconds      |
-|     500          | 99.6116 seconds | 53.8454 seconds   | 6.0645 seconds      |
-|    1000          | 198.677 seconds | 103.712 seconds   | 12.089  seconds     |
+|       5          | 1.1869 seconds  | 0.6267 seconds    | 0.0311 seconds      |
+|      10          | 2.4187 seconds  | 1.1357 seconds    | 0.0615 seconds      |
+|      25          | 5.7115 seconds  | 3.3981 seconds    | 0.1549 seconds      |
+|      50          | 10.7404 seconds | 6.5168  seconds   | 0.3091 seconds      |
+|     100          | 19.9996 seconds | 12.1113 seconds   | 0.6198 seconds      |
+|     200          | 42.6127 seconds | 22.9481 seconds   | 1.2402 seconds      |
+|     250          | 50.8068 seconds | 27.8424 seconds   | 1.5524 seconds      |
+|     500          | 99.6116 seconds | 53.8454 seconds   | 3.1036 seconds      |
+|    1000          | 198.677 seconds | 103.712 seconds   | 6.2017  seconds     |
 
    And here is the graphical representation of the results:
 
