@@ -6,7 +6,7 @@ As most of you may know HTTP/2 (HTTP/2.0) is the second most popular version of 
 
 ### HTTP/2 servers
 
-Currently various groups are trying to implement the configurations of the servers the support HTTP/2. There are two helpful links that contain information of currently available implementations of HTTP/2:
+Currently various groups are trying to implement the configurations of the servers the support HTTP/2. To learn how to write a very simple HTTP/2 server check out this [link][web3]. There are two helpful links that contain information of currently available strong implementations of HTTP/2:
 * [Known implementations of HTTP/2][web1] 
 * [Servers that support HTTP/2][web2]
 
@@ -15,3 +15,4 @@ Please note that HTTP/2 is becoming more and more popular every day and this lis
 [web0]: https://github.com/MicBrain/GSoC_CernVM-FS/wiki/What-is-Multiplexing-%3F
 [web1]: https://github.com/http2/http2-spec/wiki/Implementations
 [web2]: https://en.wikipedia.org/wiki/HTTP/2#HTTP.2FHTTPS_servers
+[web3]: https://nghttp2.org/documentation/tutorial-server.html
