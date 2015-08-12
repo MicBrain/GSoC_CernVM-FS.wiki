@@ -20,6 +20,7 @@ private:
     static size_t write_callback(void*, size_t, size_t, FILE*);
 };
 ```
+#### Testing Regular Download
 ```
   std::string *brr = new std::string("http://textfiles.com/100/914bbs.txt");
   std::string *grr = new std::string("http://textfiles.com/100/914bbs.txt");
