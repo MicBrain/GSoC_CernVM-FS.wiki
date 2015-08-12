@@ -4,5 +4,29 @@ It is important to make sure that both HTTP/1.1 and HTTP/2 act properly in this 
 
 ### Testing Regular Download
 ```
-sdf
+  std::string *brr = new std::string("http://textfiles.com/100/914bbs.txt");
+  std::string *grr = new std::string("http://textfiles.com/100/914bbs.txt");
+  std::string *vrr = new std::string("http://textfiles.com/100/914bbs.txt");
+  
+  download::JobInfo info1 = download::JobInfo(brr);
+  download::JobInfo info2 = download::JobInfo(grr);
+  download::JobInfo info3 = download::JobInfo(vrr);
+  
+  download::JobInfo *add1;
+  add1 = &info1;
+  download::JobInfo *add2;
+  add2 = &info2;
+  download::JobInfo *add3;
+  add3 =  &info3;
+  
+  download::Regular_Test test1 = download::Regular_Test(add1);
+  download::Regular_Test test2 = download::Regular_Test(add2);
+  download::Regular_Test test3 = download::Regular_Test(add3);
+  
+  std::vector<download::JobInfo*> information;
+  information.push_back(add1);
+  information.push_back(add2);
+  information.push_back(add3);
+  
+  download::Regular_Test mainTester = download::Regular_Test(information);
 ```
