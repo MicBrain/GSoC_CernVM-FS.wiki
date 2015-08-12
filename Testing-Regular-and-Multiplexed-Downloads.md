@@ -5,6 +5,22 @@ It is important to make sure that both HTTP/1.1 and HTTP/2 act properly in this 
 ### Regular Download
 #### Class structure 
 ```
+/** Gives the opporunity to test file downloads using regular 
+ * option (without pipelining or multiplexing).
+ */
+class Regular_Test {
+public:
+    Regular_Test(JobInfo*);
+    Regular_Test(std::vector<JobInfo*>);
+private:
+    double download_single_regular(char*);
+    void getting_started();
+    double truncate_double(double, int);
+    static void handle_easy_error(CURLcode, std::string);
+    static size_t write_callback(void*, size_t, size_t, FILE*);
+};
+```
+```
   std::string *brr = new std::string("http://textfiles.com/100/914bbs.txt");
   std::string *grr = new std::string("http://textfiles.com/100/914bbs.txt");
   std::string *vrr = new std::string("http://textfiles.com/100/914bbs.txt");
