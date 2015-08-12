@@ -32,3 +32,11 @@ It is important to make sure that both HTTP/1.1 and HTTP/2 act properly in this 
 ```
 
 ### Testing Multiplexed Download
+```
+std::string *brr = new std::string("http://textfiles.com/100/914bbs.txt");
+    download::JobInfo info1 = download::JobInfo(brr);
+    download::JobInfo *add1;
+    add1 = &info1;
+    
+    download::Multiplexing_Test multip = download::Multiplexing_Test(add1, 1);
+```
