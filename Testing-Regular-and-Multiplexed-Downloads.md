@@ -49,7 +49,26 @@ private:
   download::Regular_Test mainTester = download::Regular_Test(information);
 ```
 
-### Testing Multiplexed Download
+### Multiplexed Download
+####
+```
+/** Gives the opporunity to test file downloads using multiplexing 
+ * option (using HTTP2).
+ */
+class Multiplexing_Test {
+public:
+    Multiplexing_Test(JobInfo*, int);
+private:
+    static void *curl_hnd[NUM_HANDLES];
+    static int num_transfers;
+    static int hnd2num(CURL*);
+    static void dump(const char*, int, unsigned char*, size_t, char);
+    static int my_trace(CURL*, curl_infotype, char*, size_t, void*);
+    static void setup(CURL*, int, JobInfo*);
+};
+```
+
+#### Testing Multiplexed Download
 ```
   std::string *brr = new std::string("http://textfiles.com/100/914bbs.txt");
   download::JobInfo info1 = download::JobInfo(brr);
