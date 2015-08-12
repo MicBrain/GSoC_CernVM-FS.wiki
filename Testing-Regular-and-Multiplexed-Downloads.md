@@ -25,6 +25,7 @@ private:
 };
 ```
 #### Testing Regular Download
+Here is an one easy sample code you can use to test Regular_Test class. 
 ```
   std::string *brr = new std::string("http://textfiles.com/100/914bbs.txt");
   std::string *grr = new std::string("http://textfiles.com/100/914bbs.txt");
@@ -75,6 +76,7 @@ private:
 ```
 
 #### Testing Multiplexed Download
+This is an example for testing Multiplexing_Test. Here it should download the file only once. 
 ```
   std::string *brr = new std::string("http://textfiles.com/100/914bbs.txt");
   download::JobInfo info1 = download::JobInfo(brr);
