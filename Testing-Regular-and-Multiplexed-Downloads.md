@@ -2,7 +2,8 @@ It is important to make sure that both HTTP/1.1 and HTTP/2 act properly in this 
 * Regular_Test
 * Multiplexing_Test
 
-### Testing Regular Download
+### Regular Download
+#### Class structure 
 ```
   std::string *brr = new std::string("http://textfiles.com/100/914bbs.txt");
   std::string *grr = new std::string("http://textfiles.com/100/914bbs.txt");
