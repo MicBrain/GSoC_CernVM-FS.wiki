@@ -3,7 +3,11 @@ It is important to make sure that both HTTP/1.1 and HTTP/2 act properly in this 
 * Multiplexing_Test
 
 ### Regular Download
-#### Class structure 
+#### Class Structure 
+Regular_Test class has two separate constructors:
+* Regular_Test(JobInfo*) - takes a pointer to a JobInfo object and completes the whole download process for a single file,
+* Regular_Test(std::vector<JobInfo*>) - takes a vector of JobInfo objects and completes the whole download process for multiple files.
+All other member methods are private.
 ```
 /** Gives the opporunity to test file downloads using regular 
  * option (without pipelining or multiplexing).
@@ -50,7 +54,7 @@ private:
 ```
 
 ### Multiplexed Download
-####
+#### Class Structure 
 ```
 /** Gives the opporunity to test file downloads using multiplexing 
  * option (using HTTP2).
