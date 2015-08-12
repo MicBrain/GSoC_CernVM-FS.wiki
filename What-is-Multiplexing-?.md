@@ -6,10 +6,10 @@ Multiplexing is used in Networking too. Perhaps, multiplexing is the most powerf
 
 ![alt tag](https://cloud.githubusercontent.com/assets/5885065/9220436/71a79b46-4097-11e5-93a8-649565b34006.png)
 
-
-
+"Trial Download Manager"[web3] section summarizes results of one experiment that demonstrates the real power of multiplexing. 
 
 
 
 [web1]: http://searchnetworking.techtarget.com/definition/multiplexing
 [web2]: http://stackoverflow.com/questions/10480122/difference-between-http-pipeling-and-http-multiplexing-with-spdy
+[web3]: https://github.com/MicBrain/GSoC_CernVM-FS/wiki/Trial-Download-Manager
