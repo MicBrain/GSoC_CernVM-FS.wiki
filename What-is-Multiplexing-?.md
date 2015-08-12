@@ -6,7 +6,7 @@ Multiplexing is used in Networking too. Perhaps, multiplexing is the most powerf
 
 ![alt tag](https://cloud.githubusercontent.com/assets/5885065/9220436/71a79b46-4097-11e5-93a8-649565b34006.png)
 
-"Trial Download Manager"[web3] section summarizes results of one experiment that demonstrates the real power of multiplexing. 
+[Trial Download Manager][web3] section summarizes results of one experiment that demonstrates the real power of multiplexing. 
 
 
 
