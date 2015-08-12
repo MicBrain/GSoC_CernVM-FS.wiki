@@ -30,3 +30,5 @@ It is important to make sure that both HTTP/1.1 and HTTP/2 act properly in this 
   
   download::Regular_Test mainTester = download::Regular_Test(information);
 ```
+
+### Testing Multiplexed Download
