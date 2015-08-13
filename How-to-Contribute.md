@@ -2,3 +2,5 @@ CernVM-FS is an open-source software - we welcome contributors. We would love to
 * New Features,
 * Bug Fixes,
 * Documentation.
+
+If you are a university and college student aged 18 or over, you can contribute to this software through Google Summer of Code program(GSoC). 
