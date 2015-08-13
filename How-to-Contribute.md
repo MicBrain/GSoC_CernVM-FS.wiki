@@ -3,7 +3,7 @@ CernVM-FS is an open-source software - we welcome contributors. We would love to
 * Bug Fixes,
 * Documentation.
 
-If you have any suggestions or comments about this specific version of CernVM-FS, please send your suggestions using one of these methods:
+If you are interested in getting constant updates about this specific project, Click 'watch' on the github repository. If you have any suggestions or comments about this specific version of CernVM-FS, please send your suggestions using one of these methods:
 * in a mail to the mailing list,
 * as a pull request on github,
 * as an issue on github.
