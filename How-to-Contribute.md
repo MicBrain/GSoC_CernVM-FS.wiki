@@ -10,7 +10,7 @@ If you are interested in getting constant updates about this specific project, C
 
 If you are a university and college student aged 18 or over, you can contribute to this software through Google Summer of Code program(GSoC). 
 
-[The text below was composed based on 1.2. License section of curl/libcurl project.]
+*The text below was composed based on 1.2. License section of curl/libcurl project.*
 
 When contributing with code, you agree to put your changes and new code under the same license cernmfs is already using unless stated and agreed otherwise.
 
